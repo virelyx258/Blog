@@ -2,7 +2,7 @@
 
 ---
 
-这里是 **⌈路明笔记⌋** 的代码仓库。
+这里是 **⌈路明笔记⌋** 的代码仓库。1
 
 [GitHub](https://github.com/virelyx258/Blog) | [云仓](https://src.luming.cool/riseforever2026/Blog)
 

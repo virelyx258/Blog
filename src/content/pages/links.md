@@ -22,7 +22,7 @@ slug: "links"
 
 [懋和道人](https://blog.dao.js.cn/)+(https://weavatar.com/avatar/37d41e2b550633a30f5d41de61c1aa92?s=400&r=G&d=mp&ver=1754413756)/(李懋和，俗名李栋梁。书法、国画爱好者，互联网安全与前端建设者。)
 
-[lcrworld's blog](https://lcrworld.xyz)+(https://lcrworld.xyz/default-avatar.jpeg)/(lcrworld的个人博客，分享文章，记录日常)
+[lcrworld's blog](https://lcrworld.xyz)+(https://lcrworld.xyz/default-avatar.jpeg)/(lcrworld的个人博客，分享文章，记录日常。)
 
 [UpXuu](https://upxuu.com)+(https://image.luming.cool/i/2026/08/17/6a82721a3b068.webp)/(逐光而上。)
 

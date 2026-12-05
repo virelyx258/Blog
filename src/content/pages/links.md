@@ -88,7 +88,7 @@ slug: "links"
 
 [米雅乐](https://blog.miyale.cc/)+(https://image.luming.cool/i/2026/07/23/6a619b7273d45.webp)/(Coder & Designer.)
 
-[LR.C](https://bbslrc.vxni.ink/)+(https://image.luming.cool/i/2026/06/21/6a37ede8eaad4.webp)/(一位 Xiaomi Vela 快应用创作者。)
+[LR.C](https://lrcsn.org/)+(https://image.luming.cool/i/2026/06/21/6a37ede8eaad4.webp)/(一位 Xiaomi Vela 快应用创作者。)
 
 [小景](https://jingyuan-zheng.github.io/zh/)+(https://image.luming.cool/i/2026/07/23/6a62284fa496c.webp)/(随心分享有趣的技术、开源项目与生活记录。)
 

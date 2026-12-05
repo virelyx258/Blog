@@ -13,18 +13,6 @@ comments: false
 
 我很幸福。
 
-### 听歌
-
-华晨宇、邓紫棋，他们绝大部分的歌我都循环了 100+ 遍，完全能熟练地唱出来。
-
-这里列几首我喜欢的，欢迎品鉴：
-
-- 华晨宇[《七重人格》](https://music1.luming.cool/share/BkxO252JGi)
-- 华晨宇[《飞行模式》](https://music1.luming.cool/share/qg7ZPAcoCU)
-- 华晨宇[《双截棍》](https://music1.luming.cool/share/E7PBSMJxBm)
-- 邓紫棋[《受难曲》](https://music1.luming.cool/share/od6toNgdDS)
-- 邓紫棋[《夜的尽头》](https://music1.luming.cool/share/lH8r5ulv3m)
-
 ### 联系
 
 电子邮箱：hi[at]riseforever.cn（请将“[at]”替换为“@”）
@@ -34,8 +22,6 @@ GitHub：[virelyx258](https://github.com/virelyx258)
 云仓：[riseforever2026](https://src.luming.cool/riseforever2026)
 
 X：[luming_cool](https://x.com/luming_cool)
-
-**请不要添加我的国内即时通讯账户。** 无论有什么想探讨的，随时欢迎电邮交流。
 
 ### 使用的工具
 
@@ -49,7 +35,6 @@ X：[luming_cool](https://x.com/luming_cool)
 [/tools]
 
 [tools title = "生产力"]
-[Chrome](https://google.cn/chrome/)+(https://image.luming.cool/i/2026/08/07/6a75c029d170b.webp)/(网页浏览)
 [Edge](https://explore.microsoft.com/zh-cn/edge?ep=2185&form=MA14LR&es=375&cs=2324297850)+(https://image.luming.cool/i/2026/08/07/6a75c06af3bd2.webp)/(网页浏览)
 [Typora](https://typoraio.cn/)+(https://image.luming.cool/i/2026/08/07/6a75bfad4d232.webp)/(Markdown 编辑)
 
@@ -57,13 +42,13 @@ X：[luming_cool](https://x.com/luming_cool)
 
 [tools title = "开发"]
 [AIoT IDE](https://iot.mi.com/vela/quickapp/)+(https://image.luming.cool/i/2026/08/07/6a75bd500971b.webp)/(快应用编写 & 调试)
+[OpenCode](https://opencode.ai/)+(https://image.luming.cool/i/2026/12/05/6b13b2b7c1e1d.webp)/(VibeCoding 客户端)
 [VS Code](https://code.visualstudio.com/)+(https://image.luming.cool/i/2026/08/07/6a75c0ba31e58.webp)/(全能 IDE)
 [记事本](#)+(https://image.luming.cool/i/2026/08/07/6a75c16e34a58.webp)/(你懂的，真的便捷)
 [/tools]
 
 [tools title = "环境"]
-[Windows 11](https://news.microsoft.com/windows11-general-availability/)+(https://image.luming.cool/i/2026/08/07/6a75c1d50d47d.webp)/(主力系统)
-[Debian 13](https://www.debian.org/index.zh-cn.html)+(https://image.luming.cool/i/2026/08/07/6a75c2db6a6e9.webp)/(备用系统)
+[Windows 11 LTSC](https://news.microsoft.com/windows11-general-availability/)+(https://image.luming.cool/i/2026/08/07/6a75c1d50d47d.webp)/(主力系统)
 [/tools]
 
 [/collapse]

@@ -9,7 +9,7 @@ comments: false
 
 ## 关于⌈我⌋
 
-我是 RiseForever，真名路明，生于河南，高二。
+我是 RiseForever，真名路明，生于河南，高三。
 
 我很幸福。
 

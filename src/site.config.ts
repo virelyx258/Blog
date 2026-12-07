@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
     copyright: `© 2023-${new Date().getFullYear()} RiseForever`,
     links: [
       { label: 'BlogsClub', href: 'https://blogs.quest/luming', external: true },
-      { label: '笔墨迹', href: 'https://blogscn.fun/blogs/01k7zk4mhndsr6atqd1wm11f7b', external: true },
+      { label: '笔墨迹', href: 'https://bimoji.cn/blogs/01k7zk4mhndsr6atqd1wm11f7b', external: true },
       { label: '十年之约', href: 'https://www.foreverblog.cn/blog/6506.html', external: true },
       { label: '博友圈', href: 'https://www.boyouquan.com/blogs/luming.cool', external: true },
       { label: '好站网', href: 'https://haozhan.wang/site_detail.php?id=176', external: true },
